@@ -1,0 +1,7 @@
+C:\Users\5m\Desktop\egzamin3konsolowa\egzamin3konsolowa\bin\Debug\egzamin3konsolowa.exe.config
+C:\Users\5m\Desktop\egzamin3konsolowa\egzamin3konsolowa\bin\Debug\egzamin3konsolowa.exe
+C:\Users\5m\Desktop\egzamin3konsolowa\egzamin3konsolowa\bin\Debug\egzamin3konsolowa.pdb
+C:\Users\5m\Desktop\egzamin3konsolowa\egzamin3konsolowa\obj\Debug\egzamin3konsolowa.csproj.AssemblyReference.cache
+C:\Users\5m\Desktop\egzamin3konsolowa\egzamin3konsolowa\obj\Debug\egzamin3konsolowa.csproj.CoreCompileInputs.cache
+C:\Users\5m\Desktop\egzamin3konsolowa\egzamin3konsolowa\obj\Debug\egzamin3konsolowa.exe
+C:\Users\5m\Desktop\egzamin3konsolowa\egzamin3konsolowa\obj\Debug\egzamin3konsolowa.pdb
